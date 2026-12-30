@@ -4,7 +4,8 @@
 
 - Назва: `recipe-team`
 - Версія: 1.0.0 (розробка)
-- Автор: Дешаліт Кирило, група ПЗПІ-23-2, e-mail [адреса]
+- Дата: 30.12.2026
+- Автор: Дешаліт Кирило, група ПЗПІ-23-2, e-mail kyrylo.deshalit@nure.ua
 - Ліцензія: [MIT / Apache-2.0]
 - Посилання на репозиторій: https://github.com/NureDeshalitKyrylo/lab03-mas
 
