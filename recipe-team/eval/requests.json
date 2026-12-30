@@ -1,0 +1,67 @@
+[
+  {
+    "id": "R1",
+    "request": {
+      "ingredients": [
+        {"name": "картопля", "quantity": 200, "unit": "г"},
+        {"name": "морква", "quantity": 80, "unit": "г"}
+      ],
+      "servings": 2,
+      "allowed_methods": ["boiling"],
+      "dietary_restrictions": ["веганський рецепт"],
+      "preferences": "простий овочевий суп"
+    }
+  },
+  {
+    "id": "R2",
+    "request": {
+      "ingredients": [
+        {"name": "паста", "quantity": 160, "unit": "г"},
+        {"name": "помідори", "quantity": 200, "unit": "г"}
+      ],
+      "servings": 2,
+      "allowed_methods": ["boiling", "simmering"],
+      "dietary_restrictions": ["без молочних продуктів"],
+      "preferences": "паста з томатним соусом"
+    }
+  },
+  {
+    "id": "R3",
+    "request": {
+      "ingredients": [
+        {"name": "рис", "quantity": 150, "unit": "г"},
+        {"name": "вода", "quantity": 300, "unit": "мл"}
+      ],
+      "servings": 3,
+      "allowed_methods": ["boiling"],
+      "dietary_restrictions": [],
+      "preferences": "розсипчастий рис"
+    }
+  },
+  {
+    "id": "R4",
+    "request": {
+      "ingredients": [
+        {"name": "яйця", "quantity": 2, "unit": "шт."},
+        {"name": "шпинат", "quantity": 50, "unit": "г"}
+      ],
+      "servings": 1,
+      "allowed_methods": ["pan_cooking"],
+      "dietary_restrictions": ["без глютену"],
+      "preferences": "омлет зі шпинатом"
+    }
+  },
+  {
+    "id": "R5",
+    "request": {
+      "ingredients": [
+        {"name": "нут", "quantity": 200, "unit": "г"},
+        {"name": "морква", "quantity": 100, "unit": "г"}
+      ],
+      "servings": 2,
+      "allowed_methods": ["baking", "boiling"],
+      "dietary_restrictions": ["веганський рецепт", "без глютену"],
+      "preferences": "ситна страва з нутом"
+    }
+  }
+]
